@@ -1,4 +1,4 @@
 Welcome to the GopherJS wiki!
 
 Content:
-- [Bindings to JavaScript API and libraries](bindings)
+- [Bindings to JavaScript APIs and libraries](bindings)
