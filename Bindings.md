@@ -2,3 +2,4 @@
 - DOM: [honnef.co/go/js/dom](http://honnef.co/go/js/dom)
 - JS console: [honnef.co/go/js/console](http://honnef.co/go/js/console)
 - WebGL: [github.com/ajhager/webgl](https://github.com/ajhager/webgl)
+- jQuery: [github.com/gopherjs/jquery](https://github.com/gopherjs/jquery)
