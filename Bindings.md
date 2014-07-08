@@ -7,4 +7,4 @@
 - WebGL: [github.com/ajhager/webgl](https://github.com/ajhager/webgl)
 
 ## Frameworks using GopherJS
-- Wade: https://github.com/phaikawl/wade
+- Wade: [github.com/phaikawl/wade](https://github.com/phaikawl/wade)
