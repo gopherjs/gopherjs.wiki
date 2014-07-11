@@ -5,6 +5,7 @@
 - jQuery: [github.com/gopherjs/jquery](https://github.com/gopherjs/jquery)
 - JS console: [honnef.co/go/js/console](http://honnef.co/go/js/console)
 - WebGL: [github.com/ajhager/webgl](https://github.com/ajhager/webgl)
+- XHR: [honnef.co/go/js/xhr](http://honnef.co/go/js/xhr)
 
 ## Frameworks using GopherJS
 - Wade: [github.com/phaikawl/wade](https://github.com/phaikawl/wade)
