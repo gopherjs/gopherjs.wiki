@@ -7,6 +7,7 @@
 - WebGL: [github.com/gopherjs/webgl](https://github.com/gopherjs/webgl)
 - WebSocket: [github.com/gopherjs/websocket](https://github.com/gopherjs/websocket)
 - XHR: [honnef.co/go/js/xhr](http://honnef.co/go/js/xhr)
+- Chrome API [github.com/fabioberger/chrome](https://github.com/fabioberger/chrome)
 
 ## Frameworks using GopherJS
 - Wade: [github.com/phaikawl/wade](https://github.com/phaikawl/wade)
