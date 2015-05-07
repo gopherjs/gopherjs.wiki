@@ -8,6 +8,7 @@
 - WebSocket: [github.com/gopherjs/websocket](https://github.com/gopherjs/websocket)
 - XHR: [honnef.co/go/js/xhr](http://honnef.co/go/js/xhr)
 - Chrome API [github.com/fabioberger/chrome](https://github.com/fabioberger/chrome)
+- KnockoutJS: [github.com/mibitzi/gopherjs-ko](https://github.com/mibitzi/gopherjs-ko)
 
 ## Frameworks using GopherJS
 - Wade: [github.com/phaikawl/wade](https://github.com/phaikawl/wade)
