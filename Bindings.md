@@ -12,7 +12,7 @@
 - QUnit: [github.com/rusco/qunit](https://github.com/rusco/qunit)
 
 ## Frameworks using GopherJS
-- Wade: [github.com/phaikawl/wade](https://github.com/phaikawl/wade)
+- Wade: [github.com/gowade/wade](https://github.com/gowade/wade)
 
 ## Utility functions
 - [`jsutil.Wrap`](https://godoc.org/github.com/shurcooL/go/gopherjs_http/jsutil#Wrap): `Wrap` returns a wrapper func that handles the conversion from native JavaScript `js.Object` parameters to other types. For details see [issue 93 (comment)](https://github.com/gopherjs/gopherjs/issues/93#issuecomment-55475785).
