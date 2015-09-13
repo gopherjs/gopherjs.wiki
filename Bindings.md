@@ -1,18 +1,18 @@
 ## Bindings to JavaScript
 
 - AngularJS: [github.com/gopherjs/go-angularjs](https://github.com/gopherjs/go-angularjs)
+- Chrome API [github.com/fabioberger/chrome](https://github.com/fabioberger/chrome)
 - D3: [github.com/iansmith/d3](https://github.com/iansmith/d3)
 - DOM: [honnef.co/go/js/dom](http://honnef.co/go/js/dom)
 - jQuery: [github.com/gopherjs/jquery](https://github.com/gopherjs/jquery)
 - JS Builtins: [github.com/gopherjs/jsbuiltin](https://github.com/gopherjs/jsbuiltin)
 - JS console: [honnef.co/go/js/console](http://honnef.co/go/js/console)
+- KnockoutJS: [github.com/mibitzi/gopherjs-ko](https://github.com/mibitzi/gopherjs-ko)
 - localStorage: [github.com/go-humble/locstor](https://github.com/go-humble/locstor)
+- QUnit: [github.com/rusco/qunit](https://github.com/rusco/qunit)
 - WebGL: [github.com/gopherjs/webgl](https://github.com/gopherjs/webgl)
 - WebSocket: [github.com/gopherjs/websocket](https://github.com/gopherjs/websocket)
 - XHR: [honnef.co/go/js/xhr](http://honnef.co/go/js/xhr)
-- Chrome API [github.com/fabioberger/chrome](https://github.com/fabioberger/chrome)
-- KnockoutJS: [github.com/mibitzi/gopherjs-ko](https://github.com/mibitzi/gopherjs-ko)
-- QUnit: [github.com/rusco/qunit](https://github.com/rusco/qunit)
 
 ## Isomorphic Libraries
 
