@@ -6,6 +6,7 @@
 - jQuery: [github.com/gopherjs/jquery](https://github.com/gopherjs/jquery)
 - JS Builtins: [github.com/gopherjs/jsbuiltin](https://github.com/gopherjs/jsbuiltin)
 - JS console: [honnef.co/go/js/console](http://honnef.co/go/js/console)
+- localStorage: [github.com/go-humble/locstor](https://github.com/go-humble/locstor)
 - WebGL: [github.com/gopherjs/webgl](https://github.com/gopherjs/webgl)
 - WebSocket: [github.com/gopherjs/websocket](https://github.com/gopherjs/websocket)
 - XHR: [honnef.co/go/js/xhr](http://honnef.co/go/js/xhr)
