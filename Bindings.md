@@ -4,6 +4,7 @@
 - Chrome API [github.com/fabioberger/chrome](https://github.com/fabioberger/chrome)
 - D3: [github.com/iansmith/d3](https://github.com/iansmith/d3)
 - DOM: [honnef.co/go/js/dom](http://honnef.co/go/js/dom)
+- EventSource (Server-Sent Events): [github.com/shurcooL/eventsource](https://godoc.org/github.com/shurcooL/eventsource)
 - jQuery: [github.com/gopherjs/jquery](https://github.com/gopherjs/jquery)
 - JS Builtins: [github.com/gopherjs/jsbuiltin](https://github.com/gopherjs/jsbuiltin)
 - JS console: [honnef.co/go/js/console](http://honnef.co/go/js/console)
