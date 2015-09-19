@@ -10,4 +10,4 @@ The `gopherjs install` command examines the contents of a restricted set of file
 	Automatically included when building the package.
 ```
 
-Files of each of these types except .inc.js may contain build constraints, but the go command stops scanning for build constraints at the first item in the file that is not a blank line or //-style line comment.
+Files of each of these types except `.inc.js` may contain build constraints, but the `gopherjs` command stops scanning for build constraints at the first item in the file that is not a blank line or //-style line comment.
