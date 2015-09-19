@@ -11,3 +11,8 @@ The `gopherjs install` command examines the contents of a restricted set of file
 ```
 
 Files of each of these types except `.inc.js` may contain build constraints, but the `gopherjs` command stops scanning for build constraints at the first item in the file that is not a blank line or //-style line comment.
+
+#### Related Resources
+
+- https://github.com/gopherjs/gopherjs/issues/111
+- https://github.com/gopherjs/gopherjs/commit/51e33b76d50c8d6648dd80c24db26a5a81a02fcf#commitcomment-8401097
