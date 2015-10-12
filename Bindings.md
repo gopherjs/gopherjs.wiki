@@ -30,4 +30,5 @@ These libraries expose the same API for native architectures (`386`, `amd64`, `a
 
 ## Utility functions
 
-- [`jsutil.Wrap`](https://godoc.org/github.com/shurcooL/go/gopherjs_http/jsutil#Wrap): `Wrap` returns a wrapper func that handles the conversion from native JavaScript `js.Object` parameters to other types. For details see [issue 93 (comment)](https://github.com/gopherjs/gopherjs/issues/93#issuecomment-55475785).
+- [`jsutil.Wrap`](https://godoc.org/github.com/shurcooL/go/gopherjs_http/jsutil#Wrap): `Wrap` returns a wrapper func that handles the conversion from native JavaScript `js.Object` parameters to other types. For details see [issue 93 (comment)](https://github.com/gopher]js/gopherjs/issues/93#issuecomment-55475785).
+- [Promise](https://godoc.org/github.com/augustoroman/promise):  A Promises/A+ implementation in Go that allows easily exposing idiomatic synchronous Go code to JS by returning a promise.
