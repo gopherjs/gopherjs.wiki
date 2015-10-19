@@ -7,11 +7,11 @@ This document is evolving and changing as new decisions are made.  If you have a
 
 All code should conform to the `go fmt` command (and in fact, failure to do so will result in the automated test suite failing if you submit a PR).
 
-Further, we want our code to follow official Go guidelines with regard to documentation, variable names, etc. See issue #328 for some discussion.
+Further, we want our code to follow official Go guidelines with regard to documentation, variable names, etc. [See this discussion](https://github.com/gopherjs/gopherjs/pull/328#discussion_r42315597).
 
 
 ###ECMAScript compatibility
 At the moment, GopherJS only uses ECMAScript 5 features.
 
-> Usually when you use ES6 features you have a compiler like Babel + polyfills to make it compatible with older browsers. Obviously that's not an option for GopherJS. #320
+> Usually when you use ES6 features you have a compiler like Babel + polyfills to make it compatible with older browsers. Obviously that's not an option for GopherJS. [See issue #320](https://github.com/gopherjs/gopherjs/issues/320)
 
