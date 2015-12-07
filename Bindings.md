@@ -1,6 +1,7 @@
 ## Bindings to JavaScript
 
 - AngularJS: [github.com/neelance/go-angularjs](https://github.com/neelance/go-angularjs)
+- Canvas: [github.com/emersion/go-js-canvas](https://github.com/emersion/go-js-canvas)
 - Chrome API [github.com/fabioberger/chrome](https://github.com/fabioberger/chrome)
 - D3: [github.com/iansmith/d3](https://github.com/iansmith/d3)
 - DOM: [honnef.co/go/js/dom](http://honnef.co/go/js/dom)
@@ -15,14 +16,13 @@
 - WebGL: [github.com/gopherjs/webgl](https://github.com/gopherjs/webgl)
 - WebSocket: [github.com/gopherjs/websocket](https://github.com/gopherjs/websocket)
 - XHR: [honnef.co/go/js/xhr](http://honnef.co/go/js/xhr)
-- Canvas: [github.com/emersion/go-js-canvas](https://github.com/emersion/go-js-canvas)
 
 ## Isomorphic Libraries
 
 These libraries expose the same API for native architectures (`386`, `amd64`, `arm`) and `js` architecture. Using them allows writing isomorphic Go code (same Go code that can run in backend and frontend).
 
-- OpenGL ES-like unified API: [github.com/goxjs/gl](https://github.com/goxjs/gl)
 - GLFW: [github.com/goxjs/glfw](https://github.com/goxjs/glfw)
+- OpenGL ES-like unified API: [github.com/goxjs/gl](https://github.com/goxjs/gl)
 - WebSocket client: [github.com/goxjs/websocket](https://github.com/goxjs/websocket)
 
 ## Frameworks using GopherJS
