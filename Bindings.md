@@ -16,6 +16,7 @@
 - WebGL: [github.com/gopherjs/webgl](https://github.com/gopherjs/webgl)
 - WebSocket: [github.com/gopherjs/websocket](https://github.com/gopherjs/websocket)
 - XHR: [honnef.co/go/js/xhr](http://honnef.co/go/js/xhr)
+- Mithril [https://github.com/danverbraganza/go-mithril](https://github.com/danverbraganza/go-mithril)
 
 ## Isomorphic Libraries
 
