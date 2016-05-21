@@ -2,7 +2,53 @@ Some gotchas to not forget when interacting with JavaScript:
 
 - Callbacks from external JavaScript code into Go code can never be blocking.
     - See last paragraph of https://github.com/gopherjs/gopherjs#goroutines.
+- When creating a struct literal with a *js.Object in it, you have to initialize any other fields separately.  [Try it.](http://www.gopherjs.org/playground/#/iW95fuXkM4)
+```go
+	type T struct {
+		*js.Object
+		I int `js:"i"`
+	}
 
+	// You can't initialize I in the struct literal.
+	// This doesn't work.
+	t1 := &T{Object: js.Global.Get("Object").New(), I: 10}
+	fmt.Printf("%#v\n", t1.I) // prints 0
+
+	// You have to do this
+	t2 := &T{Object: js.Global.Get("Object").New()}
+	t2.I = 10
+	fmt.Printf("%#v\n", t2.I) // prints 10
+```
+- In structs with \*js.Object fields, the object exists in two parts.  The inner \*js.Object part stores the fields Javascript will see.  Those fields *must* be tagged with `js:"fieldName"`.  Other untagged fields will be stored in the outer object.  [Try it.](http://www.gopherjs.org/playground/#/NSnWFAx_wA)
+```go
+	type T struct {
+		*js.Object
+		I int `js:"i"`
+		J int
+	}
+
+	t1 := &T{Object: js.Global.Get("Object").New(), J: 20}
+	t1.I = 10
+	fmt.Printf("%#v\n", t1) // &main.T{Object:(*js.Object)(0x1), I:10, J:20}
+	println(t1) // Console shows something similar to { I: 0, J: 20, Object: { i: 10 } }
+```
+- You can "wrap" Javascript objects in Go structs to access their fields more natively.  [Try it.](http://www.gopherjs.org/playground/#/39naVzBriG)
+```go
+	// Simulate an object you get from Javascript, like an event
+	eJs := js.Global.Get("Object").New()
+	eJs.Set("eventSource", "Window")
+	println(eJs) // {eventSource: "Window"}
+
+	// Create a type to access the event slots via go
+	type Event struct {
+		*js.Object
+		EventSource string `js:"eventSource"`
+	}
+
+	// "Wrap" the JS object in a Go struct, access its fields directly
+	eGo := &Event{Object: eJs}
+	fmt.Printf("%#v\n", eGo.EventSource) // "Window"
+```
 Some gotchas when writing Go for transpilation:
 
 - The `fmt` library is very large, so excluding it from your codebase can drastically reduce JS size.
