@@ -14,6 +14,7 @@
 - localStorage: [github.com/go-humble/locstor](https://github.com/go-humble/locstor)
 - PouchDB: [github.com/flimzy/go-pouchdb](https://github.com/flimzy/go-pouchdb)
 - QUnit: [github.com/rusco/qunit](https://github.com/rusco/qunit)
+- SQL.js (SQLite3 in the browser): [github.com/flimzy/go-sql.js](https://github.com/flimzy/go-sql.js)
 - WebGL: [github.com/gopherjs/webgl](https://github.com/gopherjs/webgl)
 - WebSocket: [github.com/gopherjs/websocket](https://github.com/gopherjs/websocket)
 - XHR: [honnef.co/go/js/xhr](http://honnef.co/go/js/xhr)
