@@ -19,6 +19,26 @@ t2 := &T{Object: js.Global.Get("Object").New()}
 t2.I = 10
 fmt.Printf("%#v\n", t2.I) // prints 10
 ```
+- In structs with \*js.Object and js-tagged fields, if the \*js.Object is in the struct directly, it must be the first field.  If it's in the struct indirectly (in an embedded struct, however deep), then a) it must be the first field in the struct it's in, and b) the struct it's in must be the first field in the outer struct.  Because when GopherJS looks for the \*js.Object field, [it only looks at the field at index 0](https://github.com/gopherjs/gopherjs/blob/master/compiler/utils.go#L146).
+```go
+// This doesn't work
+type s1 struct {
+	i int `js:"i"`
+	*js.Object // Must be first
+}
+
+// This doesn't work
+type s2 struct {
+	*s1 // the *js.Object in s1 is not first
+	i2 int `js:"i2"`
+}
+
+// This definitely doesn't work
+type s3 struct {
+	i2 int `js:"i2"`
+	*s1 // s1 isn't first, AND *js.Object in s1 isn't first
+}
+```
 - In structs with \*js.Object fields, the object exists in two parts.  The inner \*js.Object part stores the fields Javascript will see.  Those fields *must* be tagged with `js:"fieldName"`.  Other untagged fields will be stored in the outer object.  [Try it.](http://www.gopherjs.org/playground/#/NSnWFAx_wA)
 ```go
 type T struct {
