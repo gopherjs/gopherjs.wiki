@@ -1,7 +1,6 @@
 ## Bindings to JavaScript
 
 - AngularJS: [github.com/neelance/go-angularjs](https://github.com/neelance/go-angularjs)
-- Canvas: [github.com/emersion/go-js-canvas](https://github.com/emersion/go-js-canvas)
 - Chrome API [github.com/fabioberger/chrome](https://github.com/fabioberger/chrome)
 - D3: [github.com/iansmith/d3](https://github.com/iansmith/d3)
 - DOM: [honnef.co/go/js/dom](http://honnef.co/go/js/dom)
