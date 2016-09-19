@@ -2,11 +2,11 @@ This page provides guidelines for developers working on GopherJS and its [relate
 
 This document is evolving and changing as new decisions are made. If you have a question not answered here, please [create an issue](https://github.com/gopherjs/gopherjs/issues/new).
 
-### General coding style
+### Style
 
-All code should conform to the `go fmt` command (and in fact, failure to do so will result in the automated test suite failing if you submit a PR).
+GopherJS aims to follow the Go style, as described in [Effective Go](https://golang.org/doc/effective_go.html) and [Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments). All new code should follow those rules. There should be no `golint` or `go vet` issues. Only exception is if editing existing code that doesn't yet follow Go style, it's acceptable to leave style change out of scope.
 
-Further, we want our code to follow official Go guidelines with regard to documentation, variable names, etc. See [this discussion](https://github.com/gopherjs/gopherjs/pull/328#discussion_r42315597).
+See [this discussion](https://github.com/gopherjs/gopherjs/pull/328#r42312962).
 
 ### ECMAScript compatibility
 
