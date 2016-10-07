@@ -1,7 +1,7 @@
 ## Bindings to JavaScript
 
 - AngularJS: [github.com/neelance/go-angularjs](https://github.com/neelance/go-angularjs)
-- Chrome API [github.com/fabioberger/chrome](https://github.com/fabioberger/chrome)
+- Chrome API: [github.com/fabioberger/chrome](https://github.com/fabioberger/chrome)
 - D3: [github.com/iansmith/d3](https://github.com/iansmith/d3)
 - DOM: [honnef.co/go/js/dom](http://honnef.co/go/js/dom)
 - EventSource (Server-Sent Events): [github.com/gopherjs/eventsource](https://godoc.org/github.com/gopherjs/eventsource)
@@ -17,7 +17,7 @@
 - WebGL: [github.com/gopherjs/webgl](https://github.com/gopherjs/webgl)
 - WebSocket: [github.com/gopherjs/websocket](https://github.com/gopherjs/websocket)
 - XHR: [honnef.co/go/js/xhr](http://honnef.co/go/js/xhr)
-- Mithril [github.com/danverbraganza/go-mithril](https://github.com/danverbraganza/go-mithril)
+- Mithril: [github.com/danverbraganza/go-mithril](https://github.com/danverbraganza/go-mithril)
 - Ace ([ace.c9.io](https://ace.c9.io/)): [maunium.net/go/gopher-ace](https://maunium.net/go/gopher-ace)
 - Mousetrap: [maunium.net/go/gopher-mousetrap](https://maunium.net/go/gopher-mousetrap)
 
