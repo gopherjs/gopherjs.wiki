@@ -84,7 +84,7 @@ Some gotchas when writing Go for transpilation:
 
 - The `fmt` library is very large, so excluding it from your codebase can drastically reduce JS size.
     - There is a package in-progress for the purposes of avoiding `fmt`: [`fmtless`](https://github.com/cathalgarvey/fmtless)
-    - Beware of dependencies that import fmt; in Go 1.6, this includes `encoding/json` (though [this may change](https://github.com/golang/go/issues/15583))
+    - Beware of dependencies that import fmt; in Go 1.6, this includes `encoding/json` (and [this won't change](https://github.com/golang/go/issues/15583))
     - Don't use `fmt.Errorf`, use `errors.New`.
     - Don't use `fmt.Sprintf`, use `strconv`.
     - Don't use `fmt.Println`, use `println` (which gopherjs converts to `console.log`)
