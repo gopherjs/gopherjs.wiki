@@ -20,6 +20,7 @@
 - Mithril: [github.com/danverbraganza/go-mithril](https://github.com/danverbraganza/go-mithril)
 - Ace ([ace.c9.io](https://ace.c9.io/)): [maunium.net/go/gopher-ace](https://maunium.net/go/gopher-ace)
 - Mousetrap: [maunium.net/go/gopher-mousetrap](https://maunium.net/go/gopher-mousetrap)
+- LeafletJS: [github.com/ctessum/go-leaflet](https://github.com/ctessum/go-leaflet)
 
 ## Isomorphic Libraries
 
