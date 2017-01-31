@@ -2,7 +2,7 @@ Some gotchas to not forget when interacting with JavaScript:
 
 - Callbacks from external JavaScript code into Go code can never be blocking.
     - See last paragraph of https://github.com/gopherjs/gopherjs#goroutines.
-- Do not use items or fields of type js.Object directly.  *js.Object must always be a pointer.  Anything that contains a *js.Object must always be a pointer.
+- Do not use items or fields of type js.Object directly.  *js.Object must always be a pointer.  A struct that embeds a *js.Object must always be a pointer.
 ```go
 type t struct {
 	*js.Object // so far so good
