@@ -2,86 +2,96 @@
 
 Some gotchas to not forget when interacting with JavaScript:
 
-- Callbacks from external JavaScript code into Go code can never be blocking.
-    - See last paragraph of https://github.com/gopherjs/gopherjs#goroutines.
-- Do not use items or fields of type js.Object directly.  *js.Object must always be a pointer.  A struct that embeds a *js.Object must always be a pointer.
-```go
-type t struct {
-	*js.Object // so far so good
-	i int `js:"i"`
-}
+-	Callbacks from external JavaScript code into Go code can never be blocking.
+	- See last paragraph of https://github.com/gopherjs/gopherjs#goroutines.
+-	Do not use items or fields of type js.Object directly. *js.Object must always be a pointer. A struct that embeds a *js.Object must always be a pointer.
 
-var v = t{} // wrong: not a pointer
-var v2 = &t{} // right
-```
-- When creating a struct literal with a *js.Object in it, you have to initialize any other fields separately.  [Try it.](http://www.gopherjs.org/playground/#/iW95fuXkM4)
-```go
-type T struct {
-	*js.Object
-	I int `js:"i"`
-}
+	```go
+	type t struct {
+		*js.Object // so far so good
+		i int `js:"i"`
+	}
 
-// You can't initialize I in the struct literal.
-// This doesn't work.
-t1 := &T{Object: js.Global.Get("Object").New(), I: 10}
-fmt.Printf("%#v\n", t1.I) // prints 0
+	var v = t{} // wrong: not a pointer
+	var v2 = &t{} // right
+	```
 
-// You have to do this
-t2 := &T{Object: js.Global.Get("Object").New()}
-t2.I = 10
-fmt.Printf("%#v\n", t2.I) // prints 10
-```
-- In structs with \*js.Object and js-tagged fields, if the \*js.Object is in the struct directly, it must be the first field.  If it's in the struct indirectly (in an embedded struct, however deep), then a) it must be the first field in the struct it's in, and b) the struct it's in must be the first field in the outer struct.  Because when GopherJS looks for the \*js.Object field, [it only looks at the field at index 0](https://github.com/gopherjs/gopherjs/blob/master/compiler/utils.go#L146).
-```go
-// This doesn't work
-type s1 struct {
-	i int `js:"i"`
-	*js.Object // Must be first
-}
+-	When creating a struct literal with a *js.Object in it, you have to initialize any other fields separately. [Try it.](http://www.gopherjs.org/playground/#/iW95fuXkM4)
 
-// This doesn't work
-type s2 struct {
-	*s1 // the *js.Object in s1 is not first
-	i2 int `js:"i2"`
-}
+	```go
+	type T struct {
+		*js.Object
+		I int `js:"i"`
+	}
 
-// This definitely doesn't work
-type s3 struct {
-	i2 int `js:"i2"`
-	*s1 // s1 isn't first, AND *js.Object in s1 isn't first
-}
-```
-- In structs with \*js.Object fields, the object exists in two parts.  The inner \*js.Object part stores the fields Javascript will see.  Those fields *must* be tagged with `js:"fieldName"`.  Other untagged fields will be stored in the outer object.  [Try it.](http://www.gopherjs.org/playground/#/NSnWFAx_wA)
-```go
-type T struct {
-	*js.Object
-	I int `js:"i"`
-	J int
-}
+	// You can't initialize I in the struct literal.
+	// This doesn't work.
+	t1 := &T{Object: js.Global.Get("Object").New(), I: 10}
+	fmt.Printf("%#v\n", t1.I) // prints 0
 
-t1 := &T{Object: js.Global.Get("Object").New(), J: 20}
-t1.I = 10
-fmt.Printf("%#v\n", t1) // &main.T{Object:(*js.Object)(0x1), I:10, J:20}
-println(t1) // Console shows something similar to
-            // { I: 0, J: 20, Object: { i: 10 } }
-```
-- You can "wrap" Javascript objects in Go structs to access their fields more natively.  [Try it.](http://www.gopherjs.org/playground/#/39naVzBriG)
-```go
-// Simulate an object you get from Javascript, like an event
-eJs := js.Global.Get("Object").New()
-eJs.Set("eventSource", "Window")
-println(eJs) // {eventSource: "Window"}
+	// You have to do this
+	t2 := &T{Object: js.Global.Get("Object").New()}
+	t2.I = 10
+	fmt.Printf("%#v\n", t2.I) // prints 10
+	```
 
-// Create a type to access the event slots via go
-type Event struct {
-	*js.Object
-	EventSource string `js:"eventSource"`
-}
+-	In structs with *js.Object and js-tagged fields, if the *js.Object is in the struct directly, it must be the first field. If it's in the struct indirectly (in an embedded struct, however deep), then a) it must be the first field in the struct it's in, and b) the struct it's in must be the first field in the outer struct. Because when GopherJS looks for the *js.Object field, [it only looks at the field at index 0](https://github.com/gopherjs/gopherjs/blob/master/compiler/utils.go#L146).
 
-// "Wrap" the JS object in a Go struct, access its fields directly
-eGo := &Event{Object: eJs}
-fmt.Printf("%#v\n", eGo.EventSource) // "Window"
-```
+	```go
+	// This doesn't work
+	type s1 struct {
+		i int `js:"i"`
+		*js.Object // Must be first
+	}
+
+	// This doesn't work
+	type s2 struct {
+		*s1 // the *js.Object in s1 is not first
+		i2 int `js:"i2"`
+	}
+
+	// This definitely doesn't work
+	type s3 struct {
+		i2 int `js:"i2"`
+		*s1 // s1 isn't first, AND *js.Object in s1 isn't first
+	}
+	```
+
+-	In structs with *js.Object fields, the object exists in two parts. The inner *js.Object part stores the fields JavaScript will see. Those fields _must_ be tagged with `js:"fieldName"`. Other untagged fields will be stored in the outer object. [Try it.](http://www.gopherjs.org/playground/#/NSnWFAx_wA)
+
+	```go
+	type T struct {
+		*js.Object
+		I int `js:"i"`
+		J int
+	}
+
+	t1 := &T{Object: js.Global.Get("Object").New(), J: 20}
+	t1.I = 10
+	fmt.Printf("%#v\n", t1) // &main.T{Object:(*js.Object)(0x1), I:10, J:20}
+	println(t1) // Console shows something similar to
+	            // { I: 0, J: 20, Object: { i: 10 } }
+	```
+
+-	You can "wrap" JavaScript objects in Go structs to access their fields more natively. [Try it.](http://www.gopherjs.org/playground/#/39naVzBriG)
+
+	```go
+	// Simulate an object you get from JavaScript, like an event
+	eJs := js.Global.Get("Object").New()
+	eJs.Set("eventSource", "Window")
+	println(eJs) // {eventSource: "Window"}
+
+	// Create a type to access the event slots via go
+	type Event struct {
+		*js.Object
+		EventSource string `js:"eventSource"`
+	}
+
+	// "Wrap" the JS object in a Go struct, access its fields directly
+	eGo := &Event{Object: eJs}
+	fmt.Printf("%#v\n", eGo.EventSource) // "Window"
+	```
+
 Some gotchas when writing Go for transpilation:
 
 - The `fmt` library is very large, so excluding it from your codebase can drastically reduce JS size.
@@ -97,26 +107,26 @@ Some gotchas when writing Go for transpilation:
 
 Some tips for interacting with JavaScript:
 
-- When making a call via `(*js.Object).Call` to non-GopherJS code, a thrown error can be caught by using `defer` and `recover`. [Try it](https://gopherjs.github.io/playground/#/Rv1xzE-IBM).
+-	When making a call via `(*js.Object).Call` to non-GopherJS code, a thrown error can be caught by using `defer` and `recover`. [Try it](https://gopherjs.github.io/playground/#/Rv1xzE-IBM).
 
-```go
-func parse(s string) (res *js.Object, err error) {
-	defer func() {
-		e := recover()
+	```go
+	func parse(s string) (res *js.Object, err error) {
+		defer func() {
+			e := recover()
 
-		if e == nil {
-			return
-		}
+			if e == nil {
+				return
+			}
 
-		if e, ok := e.(*js.Error); ok {
-			err = e
-		} else {
-			panic(e)
-		}
-	}()
+			if e, ok := e.(*js.Error); ok {
+				err = e
+			} else {
+				panic(e)
+			}
+		}()
 
-	res = js.Global.Get("JSON").Call("parse", s)
+		res = js.Global.Get("JSON").Call("parse", s)
 
-	return res, err
-}
-```
+		return res, err
+	}
+	```
