@@ -90,3 +90,26 @@ Some gotchas when writing Go for transpilation:
     - Don't use `fmt.Println`, use `println` (which gopherjs converts to `console.log`)
 - For making HTTP requests, don't use `net/http`, as importing this will also compile-in the entire TLS stack! Use [GopherJS bindings to XmlHTTPRequest](https://honnef.co/go/js/xhr) instead. For code that'll be compiled either to Go or JS, use a function that's constrained by build tags, so in JS it uses XHR and in Go it uses net/http.
 - The built-in `encoding/json` library can add a lot of bloat. If you only need to *unmarshal* JSON, use [`github.com/cathalgarvey/fmtless/encoding/json`](https://github.com/cathalgarvey/fmtless/encoding/json), which can save a lot of space.
+- When making a call via `(*js.Object).Call` to non-GopherJS code, a thrown error can be caught by using `defer` and `recover`. [Try it](https://gopherjs.github.io/playground/#/Rv1xzE-IBM).
+
+```go
+func parse(s string) (res *js.Object, err error) {
+	defer func() {
+		e := recover()
+
+		if e == nil {
+			return
+		}
+
+		if e, ok := e.(*js.Error); ok {
+			err = e
+		} else {
+			panic(e)
+		}
+	}()
+
+	res = js.Global.Get("JSON").Call("parse", s)
+
+	return res, err
+}
+```
