@@ -4,6 +4,7 @@
 - Chrome API: [github.com/fabioberger/chrome](https://github.com/fabioberger/chrome)
 - D3: [github.com/iansmith/d3](https://github.com/iansmith/d3)
 - DOM: [honnef.co/go/js/dom](http://honnef.co/go/js/dom)
+- Electron: [github.com/oskca/gopherjs-electron](https://github.com/oskca/gopherjs-electron)
 - EventSource (Server-Sent Events): [github.com/gopherjs/eventsource](https://godoc.org/github.com/gopherjs/eventsource)
 - jQuery: [github.com/gopherjs/jquery](https://github.com/gopherjs/jquery)
 - JS Builtins: [github.com/gopherjs/jsbuiltin](https://github.com/gopherjs/jsbuiltin)
@@ -21,7 +22,6 @@
 - Ace ([ace.c9.io](https://ace.c9.io/)): [maunium.net/go/gopher-ace](https://maunium.net/go/gopher-ace)
 - Mousetrap: [maunium.net/go/gopher-mousetrap](https://maunium.net/go/gopher-mousetrap)
 - LeafletJS: [github.com/ctessum/go-leaflet](https://github.com/ctessum/go-leaflet)
-- Electron: [github.com/oskca/gopherjs-electron](https://github.com/oskca/gopherjs-electron)
 
 ## Isomorphic Libraries
 
