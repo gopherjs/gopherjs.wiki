@@ -10,6 +10,7 @@
 - JS Builtins: [github.com/gopherjs/jsbuiltin](https://github.com/gopherjs/jsbuiltin)
 - JS console: [honnef.co/go/js/console](http://honnef.co/go/js/console)
 - Polymer: [code.palmstonegames.com/polymer](https://github.com/PalmStoneGames/polymer)
+- ReactJS: [facebook.github.io/react/](https://github.com/bep/gr)
 - VueJS: [github.com/oskca/gopherjs-vue](https://github.com/oskca/gopherjs-vue)
 - localStorage: [github.com/go-humble/locstor](https://github.com/go-humble/locstor)
 - PouchDB: [github.com/flimzy/go-pouchdb](https://github.com/flimzy/go-pouchdb)
