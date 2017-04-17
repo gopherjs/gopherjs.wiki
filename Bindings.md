@@ -12,7 +12,7 @@
 - Polymer: [code.palmstonegames.com/polymer](https://github.com/PalmStoneGames/polymer)
 - React: 
   - [github.com/bep/gr](https://github.com/bep/gr)
-  - [github.com/myitcv/gopherjs/react](https://godoc.org/github.com/myitcv/gopherjs/react)
+  - [github.com/myitcv/react](https://github.com/myitcv/react)
 - VueJS: [github.com/oskca/gopherjs-vue](https://github.com/oskca/gopherjs-vue)
 - localStorage: [github.com/go-humble/locstor](https://github.com/go-humble/locstor)
 - PouchDB: [github.com/flimzy/go-pouchdb](https://github.com/flimzy/go-pouchdb)
@@ -37,6 +37,7 @@ These libraries expose the same API for native architectures (`386`, `amd64`, `a
 ## Frameworks using GopherJS
 
 - Wade: [github.com/gowade/wade](https://github.com/gowade/wade)
+- Vecty [github.com/gopherjs/vecty](https://github.com/gopherjs/vecty)
 
 ## Utility functions
 
