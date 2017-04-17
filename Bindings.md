@@ -37,7 +37,7 @@ These libraries expose the same API for native architectures (`386`, `amd64`, `a
 ## Frameworks using GopherJS
 
 - Wade: [github.com/gowade/wade](https://github.com/gowade/wade)
-- Vecty [github.com/gopherjs/vecty](https://github.com/gopherjs/vecty)
+- Vecty: [github.com/gopherjs/vecty](https://github.com/gopherjs/vecty)
 
 ## Utility functions
 
