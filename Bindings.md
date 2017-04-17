@@ -12,7 +12,7 @@
 - Polymer: [code.palmstonegames.com/polymer](https://github.com/PalmStoneGames/polymer)
 - React: 
   - [github.com/bep/gr](https://github.com/bep/gr)
-  - [github.com/myitcv/react](https://github.com/myitcv/react)
+  - [myitcv.io/react](https://godoc.org/myitcv.io/react)
 - VueJS: [github.com/oskca/gopherjs-vue](https://github.com/oskca/gopherjs-vue)
 - localStorage: [github.com/go-humble/locstor](https://github.com/go-humble/locstor)
 - PouchDB: [github.com/flimzy/go-pouchdb](https://github.com/flimzy/go-pouchdb)
