@@ -35,7 +35,7 @@ Some gotchas to not forget when interacting with JavaScript:
 	fmt.Printf("%#v\n", t2.I) // prints 10
 	```
 
--	In structs with *js.Object and js-tagged fields, if the *js.Object is in the struct directly, it must be the first field. If it's in the struct indirectly (in an embedded struct, however deep), then a) it must be the first field in the struct it's in, and b) the struct it's in must be the first field in the outer struct. Because when GopherJS looks for the *js.Object field, [it only looks at the field at index 0](https://github.com/gopherjs/gopherjs/blob/master/compiler/utils.go#L146).
+-	In structs with *js.Object and js-tagged fields, if the *js.Object is in the struct directly, it must be the first field. If it's in the struct indirectly (in an embedded struct, however deep), then a) it must be the first field in the struct it's in, and b) the struct it's in must be the first field in the outer struct. Because when GopherJS looks for the *js.Object field, it only looks at the field at index 0.
 
 	```go
 	// This doesn't work
