@@ -15,7 +15,7 @@
   - [myitcv.io/react](https://godoc.org/myitcv.io/react)
 - VueJS: [github.com/oskca/gopherjs-vue](https://github.com/oskca/gopherjs-vue)
 - localStorage: [github.com/go-humble/locstor](https://github.com/go-humble/locstor)
-- PouchDB: [github.com/flimzy/go-pouchdb](https://github.com/flimzy/go-pouchdb)
+- PouchDB: [github.com/flimzy/kivik](https://github.com/flimzy/kivik)
 - QUnit: [github.com/rusco/qunit](https://github.com/rusco/qunit)
 - SQL.js (SQLite3 in the browser): [github.com/flimzy/go-sql.js](https://github.com/flimzy/go-sql.js)
 - WebGL: [github.com/gopherjs/webgl](https://github.com/gopherjs/webgl)
