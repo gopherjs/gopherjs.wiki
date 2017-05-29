@@ -26,6 +26,7 @@
 - Mousetrap: [maunium.net/go/gopher-mousetrap](https://maunium.net/go/gopher-mousetrap)
 - LeafletJS: [github.com/ctessum/go-leaflet](https://github.com/ctessum/go-leaflet)
 - gotalk: [github.com/Archs/js/gotalk](https://github.com/Archs/js/tree/master/gotalk)
+- gRPC Web: [github.com/johanbrandhorst/gopherjs-improbable-grpc-web](https://github.com/johanbrandhorst/gopherjs-improbable-grpc-web) and [protoc-gen-gopherjs](https://github.com/johanbrandhorst/protoc-gen-gopherjs)
 
 ## Isomorphic Libraries
 
