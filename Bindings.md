@@ -27,6 +27,7 @@
 - LeafletJS: [github.com/ctessum/go-leaflet](https://github.com/ctessum/go-leaflet)
 - gotalk: [github.com/Archs/js/gotalk](https://github.com/Archs/js/tree/master/gotalk)
 - gRPC Web: [github.com/johanbrandhorst/gopherjs-improbable-grpc-web](https://github.com/johanbrandhorst/gopherjs-improbable-grpc-web) and [protoc-gen-gopherjs](https://github.com/johanbrandhorst/protoc-gen-gopherjs)
+- ProtobufJS: [github.com/johanbrandhorst/jspb](https://github.com/johanbrandhorst/jspb)
 
 ## Isomorphic Libraries
 
