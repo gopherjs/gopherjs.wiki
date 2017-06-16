@@ -14,6 +14,7 @@
   - [github.com/bep/gr](https://github.com/bep/gr)
   - [myitcv.io/react](https://godoc.org/myitcv.io/react)
 - VueJS: [github.com/oskca/gopherjs-vue](https://github.com/oskca/gopherjs-vue)
+- LevelUP: [https://github.com/fiatjaf/levelup-js](https://github.com/fiatjaf/levelup-js) (isomorphic with https://github.com/fiatjaf/levelup)
 - localStorage: [github.com/go-humble/locstor](https://github.com/go-humble/locstor)
 - PouchDB: [github.com/flimzy/kivik](https://github.com/flimzy/kivik)
 - QUnit: [github.com/rusco/qunit](https://github.com/rusco/qunit)
