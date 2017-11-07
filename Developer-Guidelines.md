@@ -21,10 +21,10 @@ go get -u github.com/shurcooL/httpfs/filter
 
 Currently, `./compiler/natives` package is generated to statically embed the contents of its [src](https://github.com/gopherjs/gopherjs/tree/master/compiler/natives/src) subdirectory. If you're changing its contents, you'll need to regenerate that package for it to take effect.
 
-Alternatively, for rapid development, you may build with `dev` build tag:  
-`go install -v -tags=dev github.com/gopherjs/gopherjs`  
+Alternatively, for rapid development, you may build with `gopherjsdev` build tag:  
+`go install -v -tags=gopherjsdev github.com/gopherjs/gopherjs`  
 (and `touch $GOPATH/bin/gopherjs` so stale GOPATH/pkg/*_js files get rebuilt).  
-That way, the [`natives.FS` filesystem](https://godoc.org/github.com/gopherjs/gopherjs/compiler/natives#FS) will read directly from disk. Read [here](https://github.com/shurcooL/vfsgen#go-generate-usage) for more information on `dev` build tag mode.
+That way, the [`natives.FS` filesystem](https://godoc.org/github.com/gopherjs/gopherjs/compiler/natives#FS) will read directly from disk. Read [here](https://github.com/shurcooL/vfsgen#go-generate-usage) for more information on `gopherjsdev` build tag mode (note that `dev` build tag isn't used to avoid overlap with users' projects, see https://github.com/gopherjs/gopherjs/issues/645).
 
 If your pull request contains changes to that package, it should include the regenerated files.
 
