@@ -6,6 +6,7 @@
 - DOM: [honnef.co/go/js/dom](http://honnef.co/go/js/dom)
 - Electron: [github.com/oskca/gopherjs-electron](https://github.com/oskca/gopherjs-electron)
 - EventSource (Server-Sent Events): [github.com/gopherjs/eventsource](https://godoc.org/github.com/gopherjs/eventsource)
+- Frappé Charts: [github.com/cnguy/gopherjs-frappe-charts](https://github.com/cnguy/gopherjs-frappe-charts)
 - jQuery: [github.com/gopherjs/jquery](https://github.com/gopherjs/jquery)
 - JS Builtins: [github.com/gopherjs/jsbuiltin](https://github.com/gopherjs/jsbuiltin)
 - JS console: [honnef.co/go/js/console](http://honnef.co/go/js/console)
