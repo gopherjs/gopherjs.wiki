@@ -8,7 +8,7 @@ GopherJS aims to follow the Go style, as described in [Effective Go](https://gol
 
 See [this discussion](https://github.com/gopherjs/gopherjs/pull/328#r42312962).
 
-### Code generation
+### Code generation ###
 
 GopherJS relies on standard `//go:generate` directives to generate code. Running  
 `go generate github.com/gopherjs/gopherjs/... && go install -v github.com/gopherjs/gopherjs`  
