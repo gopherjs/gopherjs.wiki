@@ -30,9 +30,9 @@ const json = `{"menu": {
 }}`
 
 type MenuItem struct {
-	raw     *js.Object
-	Value   string `js:"value"`
-	OnClick string `js:"onclick"`
+	raw   *js.Object
+	Value string `js:"value"`
+	Href  string `js:"href"`
 }
 
 type Popup struct {
