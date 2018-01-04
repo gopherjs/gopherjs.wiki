@@ -47,7 +47,7 @@ type Menu struct {
 	Popup *Popup `js:"popup"`
 }
 
-func ParseJSON(responseText string) (obj *js.Object) {
+func ParseJSON(responseText string) *js.Object {
 	return js.Global.Get("JSON").Call("parse", responseText)
 }
 
@@ -66,5 +66,4 @@ func main() {
 	m := &Menu{raw: menuJS}
 	println(m.Popup.MenuItems[1].Value)
 }
-
 ```
