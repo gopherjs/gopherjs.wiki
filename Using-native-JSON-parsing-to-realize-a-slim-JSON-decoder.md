@@ -7,6 +7,7 @@ This small example is meant to highlight some of the advanced features of gopher
 ## Use Cases
 ### Data Store
 By writing a small wrapper around the parsed JSON data it is possible to write a convenient data store built around JSON received from a REST server.
+Of course it is also possible to use sql struct tags if that is where your data server side comes from.
 
 ### Using Structs mapping your application data front and server side.
 By using json:"property" struct tags you can conveniently use the stdlib json library serverside and then reuse your structs clientside with the `js:"property" struct tag.
