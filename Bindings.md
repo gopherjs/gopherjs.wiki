@@ -4,6 +4,8 @@
 - Chrome API: [github.com/fabioberger/chrome](https://github.com/fabioberger/chrome)
 - D3: [github.com/iansmith/d3](https://github.com/iansmith/d3)
 - DOM: [honnef.co/go/js/dom](http://honnef.co/go/js/dom)
+- Canvas: [github.com/oskca/gopherjs-canvas](https://github.com/oskca/gopherjs-canvas)
+- VueJS: [github.com/oskca/gopherjs-vue](https://github.com/oskca/gopherjs-vue)
 - Electron: [github.com/oskca/gopherjs-electron](https://github.com/oskca/gopherjs-electron)
 - EventSource (Server-Sent Events): [github.com/gopherjs/eventsource](https://godoc.org/github.com/gopherjs/eventsource)
 - Frappé Charts: [github.com/cnguy/gopherjs-frappe-charts](https://github.com/cnguy/gopherjs-frappe-charts)
@@ -14,7 +16,6 @@
 - React: 
   - [github.com/bep/gr](https://github.com/bep/gr)
   - [myitcv.io/react](https://godoc.org/myitcv.io/react)
-- VueJS: [github.com/oskca/gopherjs-vue](https://github.com/oskca/gopherjs-vue)
 - LevelUP: [https://github.com/fiatjaf/levelup-js](https://github.com/fiatjaf/levelup-js) (isomorphic with https://github.com/fiatjaf/levelup)
 - localStorage: [github.com/go-humble/locstor](https://github.com/go-humble/locstor)
 - PouchDB: [github.com/flimzy/kivik](https://github.com/flimzy/kivik)
