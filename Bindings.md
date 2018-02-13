@@ -5,7 +5,9 @@
 - D3: [github.com/iansmith/d3](https://github.com/iansmith/d3)
 - DOM: [honnef.co/go/js/dom](http://honnef.co/go/js/dom)
 - Canvas: [github.com/oskca/gopherjs-canvas](https://github.com/oskca/gopherjs-canvas)
-- VueJS: [github.com/oskca/gopherjs-vue](https://github.com/oskca/gopherjs-vue)
+- VueJS:
+  - [github.com/oskca/gopherjs-vue](https://github.com/oskca/gopherjs-vue)
+  - [github.com/huckridgesw/hvue](https://github.com/HuckRidgeSW/hvue)
 - Electron: [github.com/oskca/gopherjs-electron](https://github.com/oskca/gopherjs-electron)
 - EventSource (Server-Sent Events): [github.com/gopherjs/eventsource](https://godoc.org/github.com/gopherjs/eventsource)
 - Frappé Charts: [github.com/cnguy/gopherjs-frappe-charts](https://github.com/cnguy/gopherjs-frappe-charts)
