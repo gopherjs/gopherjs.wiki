@@ -73,10 +73,10 @@ Some gotchas to not forget when interacting with JavaScript:
 	            // { I: 0, J: 20, Object: { i: 10 } }
 	```
 
-- Docoding JSON
-  - Decoding JSON into pure-Go data structures (where no struct has *js.Object fields or `js:"..."` tags) using encoding/json works.
-  - Decoding JSON into pure-JS data structures (where every struct has *js.Object fields and every field has `js:"..."` tags) using [the native JSON parser](https://github.com/gopherjs/gopherjs/wiki/Using-native-JSON-parsing-to-realize-a-slim-JSON-decoder) works.
-  - Decoding JSON into mixed Go/JS data structures (where every struct has a *js.Object field but not all fields have `js:"..."` tags) is problematic.  `encoding/json` does not initialize the *js.Object field, and if you try to write `UnmarshalJSON` methods for your types to do so, you have trouble reading embedded structs.  _Or at least I did.  I believe, but haven't checked, that this is because to call Decoder.Decode, you must pass the address of the struct to read data into, which calls the internal GopherJS function `$internalize`, which copies data (though maybe not always?), and so you're modifying a copy.  If you find a way, please update this tip, of course._
+- Decoding JSON
+  - Decoding JSON into pure-Go data structures (where no struct has `*js.Object` fields or `js:"..."` tags) using `encoding/json` works.
+  - Decoding JSON into pure-JS data structures (where every struct has `*js.Object` fields and every field has `js:"..."` tags) using [the native JSON parser](https://github.com/gopherjs/gopherjs/wiki/Using-native-JSON-parsing-to-realize-a-slim-JSON-decoder) works.
+  - Decoding JSON into mixed Go/JS data structures (where every struct has a `*js.Object` field but not all fields have `js:"..."` tags) is problematic.  `encoding/json` does not initialize the `*js.Object` field, and if you try to write `UnmarshalJSON` methods for your types to do so, you have trouble reading embedded structs.  _Or at least I did.  I believe, but haven't checked, that this is because to call `Decoder.Decode`, you must pass the address of the struct to read data into, which calls the internal GopherJS function `$internalize`, which copies data (though maybe not always?), and so you're modifying a copy.  If you find a way, please update this tip, of course._
 
 Some gotchas when writing Go for transpilation:
 
