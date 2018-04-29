@@ -2,13 +2,13 @@
 
 #### Why is GopherJS generated code so big?
 
-GopherJS reimpliments most of the Go runtime in Javascript, so that's a start.  A lot of things import the `fmt` package, which is a sizable chunk of code.  In general, GopherJS code is so large for reasons similar to the reason Go executables are so large: they're statically linked.  In the Go case, literally; in the GopherJS case, metaphorically speaking, but the idea is similar.
+GopherJS reimpliments most of the Go runtime in Javascript, so that's a start.  A lot of things import the `fmt` and `reflect` packages, which represents a sizable chunk of code. In general, GopherJS code is so large for reasons similar to the reason Go executables are so large: they're statically linked. In the Go case, literally; in the GopherJS case, metaphorically speaking, but the idea is similar.
 
 #### What can I do to reduce the downloaded code size, or ameliorate the cost of downloading so much code?
 
-- Use gzip compression.
+- Follow these [performance tips](https://github.com/gopherjs/gopherjs#performance-tips)
 - Try not to import packages you don't really need, like `fmt`.
-- Check out jsgo.io, which splits up GopherJS code into per-package files, essentially making GopherJS code non-monolithic / non-"statically linked", and increasing the likelihood and usefulness of caching at the package level.
+- Check out [jsgo.io](https://github.com/dave/jsgo), which splits up GopherJS code into per-package files that are cached behind a CDN, essentially making GopherJS code non-monolithic / non-"statically linked", and increasing the likelihood and usefulness of caching at the package level.
 
 #### Why not implement a tree-shaker / dead code eliminator?
 
