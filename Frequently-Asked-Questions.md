@@ -12,6 +12,9 @@ GopherJS reimpliments most of the Go runtime in Javascript, so that's a start.  
 
 #### Why not implement a tree-shaker / dead code eliminator?
 
+We do!  But that's both harder than it sounds, and not as useful as it sounds.  "It's hard to dead code eliminate in Go in the presence of the `reflect` package. You can call arbitrary methods on types at runtime, for example.  And importing pretty much anything ends up importing `reflect`." -- [@Zeebo](https://gophers.slack.com/archives/C039C0R2T/p1524930721000078)  "Even in the absence of reflection, interfaces make it hard to prove what methods can safely be eliminated." -- [@myitcv](https://gophers.slack.com/archives/C039C0R2T/p1524934476000027)
+
+
 ## External JavaScript Libraries
 
 #### How can I reference variables and functions in an external JavaScript library?
@@ -76,5 +79,3 @@ like this:
 ```
 var pdfWorker = js.Global.Get("PDFWorker")
 ```
-
-We do!  But that's both harder than it sounds, and not as useful as it sounds.  "It's hard to dead code eliminate in Go in the presence of the `reflect` package. You can call arbitrary methods on types at runtime, for example.  And importing pretty much anything ends up importing `reflect`." -- [@Zeebo](https://gophers.slack.com/archives/C039C0R2T/p1524930721000078)  "Even in the absence of reflection, interfaces make it hard to prove what methods can safely be eliminated." -- [@myitcv](https://gophers.slack.com/archives/C039C0R2T/p1524934476000027)
