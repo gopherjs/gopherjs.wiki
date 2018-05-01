@@ -61,8 +61,7 @@ In your `main.go` file, include a line like this, near the top of the file:
 //go:generate gopherjs build main.go pdf.inc.js -o app.js
 ```
 Add any additional libraries after `pdf.inc.js` (e.g. `pdf.worker.inc.js pdf_viewer.inc.js`). You
-can also add `-m` to the end of the `go:generate` line to minify all of the compiled code,
-including the external JavaScript libraries.
+can also add `-m` to the end of the `go:generate` line to minify the Go code. The included JavaScript code (`*.inc.js`) will have been minified by default in webpack version >= 4.
 ```
 //go:generate gopherjs build main.go pdf.inc.js -o app.js -m
 ```
