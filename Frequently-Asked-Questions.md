@@ -79,3 +79,5 @@ like this:
 ```
 var pdfWorker = js.Global.Get("PDFWorker")
 ```
+
+You need to re-run the `go generate ./main.go` after any changes to your Go source code (in any of your Go files).
