@@ -28,7 +28,7 @@ where `[external_library]` is the one you want to use (e.g. "pdfjs-dist").
 
 In the external library code that is installed in `node_modules` (e.g. "node_modules/pdfjs-dist")
 find the "source code" version of the library (e.g. "node_modules/pdfjs-dist/lib/pdf.js").
-This file will be the one that includes lines that start with `exports.` followed by some symbol the 
+This file will be the one that includes lines that start with `exports.` followed by some symbol in the 
 library's API (e.g. `exports.PDFWorker = pdfjsDisplayAPI.PDFWorker;`).
 
 Create a `webpack.config.js` file with the following contents in the top-level of your project:
