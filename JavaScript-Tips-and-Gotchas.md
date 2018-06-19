@@ -73,6 +73,8 @@ Some gotchas to not forget when interacting with JavaScript:
 	            // { I: 0, J: 20, Object: { i: 10 } }
 	```
 
+- Putting "non-scalar" types (like slices, arrays, and maps) in JS-structs doesn't work.  See https://github.com/gopherjs/gopherjs/issues/460.
+
 - Decoding JSON
   - Decoding JSON into pure-Go data structures (where no struct has `*js.Object` fields or `js:"..."` tags) using `encoding/json` works.
   - Decoding JSON into pure-JS data structures (where every struct has `*js.Object` fields and every field has `js:"..."` tags) using [the native JSON parser](https://github.com/gopherjs/gopherjs/wiki/Using-native-JSON-parsing-to-realize-a-slim-JSON-decoder) works.
