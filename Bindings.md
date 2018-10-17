@@ -17,6 +17,7 @@
 - JS console: [honnef.co/go/js/console](http://honnef.co/go/js/console)
 - Polymer: [code.palmstonegames.com/polymer](https://github.com/PalmStoneGames/polymer)
 - React: 
+  - [github.com/rocketlaunchr/react](https://github.com/rocketlaunchr/react)
   - [github.com/bep/gr](https://github.com/bep/gr)
   - [myitcv.io/react](https://godoc.org/myitcv.io/react)
 - LevelUP: [https://github.com/fiatjaf/levelup-js](https://github.com/fiatjaf/levelup-js) (isomorphic with https://github.com/fiatjaf/levelup)
