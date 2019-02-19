@@ -139,3 +139,39 @@ Some tips for interacting with JavaScript:
 		return res, err
 	}
 	```
+Some tips for shrinking the compiled output
+
+-	Use the `--minify` flag in the compiler to shrink the produced JavaScript as much as possible
+-	Further shrinking be achieved by using GZIP compression. Modern web browsers allow for GZIP compressed JavaScript to be sent instead of JavaScript. This can be done by GZIP compressing the GopherJS output and then serving it with a wrapper around the http.ServeContent function:
+
+```
+// compress the GopherJS output with the command: gzip -9 -k -f frontend/js/myproject.js
+// creating the file myproject.js.gz
+
+
+//servePreCompress serves the GZIP version when the web browsers asks for the normal version
+func servePreCompress(path, dir string) func(w http.ResponseWriter, r *http.Request) {
+	return func(w http.ResponseWriter, r *http.Request) {
+		if !strings.Contains(r.Header.Get("Accept-Encoding"), "gzip") {
+			w.WriteHeader(http.StatusNotImplemented)
+			fmt.Fprintln(w, "Only send via gzip")
+			return
+		}
+
+		content, err := os.Open(dir + path )
+		if err != nil {
+			w.WriteHeader(http.StatusInternalServerError)
+			fmt.Fprintln(w, "cannot open file: "+err.Error())
+			return
+		}
+		w.Header().Set("Content-Encoding", "gzip")
+		http.ServeContent(w, r, path, time.Now(), content)
+	}
+}
+
+...
+//register the handler to catch the request for the normal js file
+//This request it trigger by the foillowing html:
+//     <script src="./js/myproject.js"></script> 
+http.HandleFunc("/js/myproject.js", servePreCompress("/js/myproject.js.gz", "/var/www"))
+```
