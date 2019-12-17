@@ -28,7 +28,7 @@
 - WebGL: [github.com/gopherjs/webgl](https://github.com/gopherjs/webgl)
 - WebSocket: [github.com/gopherjs/websocket](https://github.com/gopherjs/websocket)
 - XHR:
-  - [github.com/rocketlaunchr/gopherjs-xhr](https://github.com/rocketlaunchr/gopherjs-xhr)
+  - [github.com/rocketlaunchr/gopherjs-xhr](https://github.com/rocketlaunchr/gopherjs-xhr) (idiomatic Go)
   - [honnef.co/go/js/xhr](http://honnef.co/go/js/xhr)
 - Mithril: [github.com/danverbraganza/go-mithril](https://github.com/danverbraganza/go-mithril)
 - Ace ([ace.c9.io](https://ace.c9.io/)): [maunium.net/go/gopher-ace](https://maunium.net/go/gopher-ace)
