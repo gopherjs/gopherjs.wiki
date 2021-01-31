@@ -2,7 +2,31 @@ This page provides guidelines for developers working on GopherJS and its [relate
 
 This document is evolving and changing as new decisions are made. If you have a question not answered here, please [create an issue](https://github.com/gopherjs/gopherjs/issues/new).
 
-### Style
+### Guidelines for merging PRs
+
+_Note: These are the effective rules as they've been implemented since push access was granted beyond just the project creator (Richard). The health and future of the GopherJS project is being discussed in [issue 894](https://github.com/gopherjs/gopherjs/issues/894), which may result in these guidelines being modified._
+
+As of 2021/01/31, the list of people that have write access to the GopherJS repository includes:
+
+- **@flimzy**
+- **@myitcv**
+- **@hajimehoshi**
+- **@dmitshur**
+- **@neelance**
+
+These people have access to leave a +2 (LGTM) review and merge PRs.
+
+A PR may be merged after going through a code review and getting one +2 review from one of the people with +2 access. A code change may be pushed directly to master without going through code review, but it's preferable to avoid this whenever possible (use your best judgement). It is always okay to revert a breaking change without waiting for code review.
+
+### Acceptable PRs
+
+PRs should keep GopherJS functional (generally this means keeping the CI green), not break existing users in huge ways (minor changes to broken things are okay), and try to keep the codebase as simple and easy to maintain (instead of adding complexity and dependencies).
+
+Changes that significantly modify functionality are expected to be discussed in an issue first, looking for an agreement from people with +2 access, before sending a PR for code review.
+
+Please keep in mind that people who are able to review PRs have limited bandwidth. If your PR isn't getting attention, please see [issue 894](https://github.com/gopherjs/gopherjs/issues/894).
+
+### Code style
 
 GopherJS aims to follow the Go style, as described in [Effective Go](https://golang.org/doc/effective_go.html) and [Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments). All new code should follow those rules. There should be no `golint` or `go vet` issues. Only exception is if editing existing code that doesn't yet follow Go style, it's acceptable to leave style change out of scope.
 
