@@ -59,5 +59,3 @@ At this time, GopherJS only uses ECMAScript 5 features.
 > Usually when you use ES6 features you have a compiler like Babel + polyfills to make it compatible with older browsers. Obviously that's not an option for GopherJS. I don't want to sacrifice compatibility just for some nicer syntax in generated files. If you find some major performance gain, then we can talk about it. Otherwise I'd like to stick with widely supported features.
 
 See [issue #320](https://github.com/gopherjs/gopherjs/issues/320#issuecomment-146468041).
-
-Test, please ignore and don't merge.
