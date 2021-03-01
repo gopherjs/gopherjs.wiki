@@ -52,6 +52,16 @@ That way, the [`natives.FS` filesystem](https://godoc.org/github.com/gopherjs/go
 
 If your pull request contains changes to that package, it should include the regenerated files.
 
+### Versions
+
+Up to GopherJS 1.12-3, GopherJS loosely followed upstream Go's versioning scheme. Specifically, GopherJS borrowed the upstream major & minor versions, and applied its own patch version with a `-X` suffix.  It was assumed that GopherJS X.Y was compatible with all versions of Go X.Y.??.
+
+Starting with GopherJS 1.12-3 +1, we're using a new versioning schema, which separates GopherJS versions from Go versions. This is to make it clear when GopherJS tooling is updated, irrespective of the supported version of Go. The new versioning schema is simply:
+
+`<gopherjs semver>+go<ver>`
+
+To demonstrate, GopherJS version `1.12-3` becomes `1.12.3+go1.12`. If/when a breaking change is made to GopherJS, the GopherJS version may increment, regardless of whether the supported Go version increments. I.e we may have `2.0.0+go1.12`.  Likewise, the Go support may increment, without any breaking changes, leading to something like: `1.13.0+go1.16`.
+
 ### ECMAScript compatibility
 
 At this time, GopherJS only uses ECMAScript 5 features.
