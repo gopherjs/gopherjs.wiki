@@ -39,6 +39,7 @@ GopherJS relies on standard `//go:generate` directives to generate code. Running
 should regenerate all packages and reinstall `gopherjs`. You may need extra dependencies for generation:
 
 ```
+npm install uglifyjs
 go get -u github.com/shurcooL/vfsgen/cmd/vfsgendev
 go get -u github.com/shurcooL/httpfs/filter
 ```
