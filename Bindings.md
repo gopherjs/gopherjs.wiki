@@ -26,6 +26,7 @@
 - QUnit: [github.com/rusco/qunit](https://github.com/rusco/qunit)
 - SQL.js (SQLite3 in the browser): [github.com/flimzy/go-sql.js](https://github.com/flimzy/go-sql.js)
 - WebGL: [github.com/gopherjs/webgl](https://github.com/gopherjs/webgl)
+- Three.js: [github.com/Lngramos/three](https://github.com/Lngramos/three)
 - WebSocket: [github.com/gopherjs/websocket](https://github.com/gopherjs/websocket)
 - XHR:
   - [github.com/rocketlaunchr/gopherjs-xhr](https://github.com/rocketlaunchr/gopherjs-xhr) (idiomatic Go)
