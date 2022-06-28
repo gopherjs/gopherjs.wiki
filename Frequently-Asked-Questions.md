@@ -2,7 +2,7 @@
 
 #### Why is GopherJS generated code so big?
 
-GopherJS reimpliments most of the Go runtime in Javascript, so that's a start.  A lot of things import the `fmt` and `reflect` packages, which represents a sizable chunk of code. In general, GopherJS code is so large for reasons similar to the reason Go executables are so large: they're statically linked. In the Go case, literally; in the GopherJS case, metaphorically speaking, but the idea is similar.
+GopherJS reimplements most of the Go runtime in Javascript, so that's a start.  A lot of things import the `fmt` and `reflect` packages, which represents a sizable chunk of code. In general, GopherJS code is so large for reasons similar to the reason Go executables are so large: they're statically linked. In the Go case, literally; in the GopherJS case, metaphorically speaking, but the idea is similar.
 
 #### What can I do to reduce the downloaded code size, or ameliorate the cost of downloading so much code?
 
