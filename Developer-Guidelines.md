@@ -6,9 +6,10 @@ This document is evolving and changing as new decisions are made. If you have a 
 
 _Note: These are the effective rules as they've been implemented since push access was granted beyond just the project creator (Richard). The health and future of the GopherJS project is being discussed in [issue 894](https://github.com/gopherjs/gopherjs/issues/894), which may result in these guidelines being modified._
 
-As of 2021/01/31, the list of people that have write access to the GopherJS repository includes:
+As of 2022/09/06, the list of people that have write access to the GopherJS repository includes:
 
 - **@flimzy**
+- **@nevkontakte**
 - **@myitcv**
 - **@hajimehoshi**
 - **@dmitshur**
@@ -59,9 +60,9 @@ Up to GopherJS 1.12-3, GopherJS loosely followed upstream Go's versioning scheme
 
 Starting with GopherJS 1.12-3 +1, we're using a new versioning schema, which separates GopherJS versions from Go versions. This is to make it clear when GopherJS tooling is updated, irrespective of the supported version of Go. The new versioning schema is simply:
 
-`<gopherjs semver>+go<ver>`
+`v<gopherjs semver>+go<ver>`
 
-To demonstrate, GopherJS version `1.12-3` becomes `1.12.3+go1.12`. If/when a breaking change is made to GopherJS, the GopherJS version may increment, regardless of whether the supported Go version increments. I.e we may have `2.0.0+go1.12`.  Likewise, the Go support may increment, without any breaking changes, leading to something like: `1.13.0+go1.16`.
+To demonstrate, GopherJS version `1.12-3` becomes `v1.12.3+go1.12`. If/when a breaking change is made to GopherJS, the GopherJS version may increment, regardless of whether the supported Go version increments. I.e we may have `v2.0.0+go1.12`.  Likewise, the Go support may increment, without any breaking changes, leading to something like: `v1.13.0+go1.16`.
 
 ### ECMAScript compatibility
 
