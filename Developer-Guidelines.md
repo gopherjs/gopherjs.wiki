@@ -33,27 +33,6 @@ GopherJS aims to follow the Go style, as described in [Effective Go](https://gol
 
 See [this discussion](https://github.com/gopherjs/gopherjs/pull/328#r42312962).
 
-### Code generation ###
-
-GopherJS relies on standard `//go:generate` directives to generate code. Running  
-`go generate github.com/gopherjs/gopherjs/... && go install -v github.com/gopherjs/gopherjs`  
-should regenerate all packages and reinstall `gopherjs`. You may need extra dependencies for generation:
-
-```
-npm install uglifyjs
-go get -u github.com/shurcooL/vfsgen/cmd/vfsgendev
-go get -u github.com/shurcooL/httpfs/filter
-```
-
-Currently, `./compiler/natives` package is generated to statically embed the contents of its [src](https://github.com/gopherjs/gopherjs/tree/master/compiler/natives/src) subdirectory. If you're changing its contents, you'll need to regenerate that package for it to take effect.
-
-Alternatively, for rapid development, you may build with `gopherjsdev` build tag:  
-`go install -v -tags=gopherjsdev github.com/gopherjs/gopherjs`  
-(and `touch $GOPATH/bin/gopherjs` so stale GOPATH/pkg/*_js files get rebuilt).  
-That way, the [`natives.FS` filesystem](https://godoc.org/github.com/gopherjs/gopherjs/compiler/natives#FS) will read directly from disk. Read [here](https://github.com/shurcooL/vfsgen#go-generate-usage) for more information on `gopherjsdev` build tag mode (note that `dev` build tag isn't used to avoid overlap with users' projects, see https://github.com/gopherjs/gopherjs/issues/645).
-
-If your pull request contains changes to that package, it should include the regenerated files.
-
 ### Versions
 
 Up to GopherJS 1.12-3, GopherJS loosely followed upstream Go's versioning scheme. Specifically, GopherJS borrowed the upstream major & minor versions, and applied its own patch version with a `-X` suffix.  It was assumed that GopherJS X.Y was compatible with all versions of Go X.Y.??.
