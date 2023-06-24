@@ -29,7 +29,7 @@ Please keep in mind that people who are able to review PRs have limited bandwidt
 
 ### Code style
 
-GopherJS aims to follow the Go style, as described in [Effective Go](https://golang.org/doc/effective_go.html) and [Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments). All new code should follow those rules. There should be no `golint` or `go vet` issues. Only exception is if editing existing code that doesn't yet follow Go style, it's acceptable to leave style change out of scope.
+GopherJS aims to follow the Go style, as described in [Effective Go](https://golang.org/doc/effective_go.html) and [Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments). We also use [golangci-lint](https://golangci-lint.run/) to enforce some project-specific style and linting rules on newly changed code. Most notably, at the moment, we have adopted [gofumpt](https://github.com/mvdan/gofumpt) as a stricter style than the standard [gofmt](https://pkg.go.dev/cmd/gofmt). All new code should follow those rules. There should be no `golint` or `go vet` issues. Only exception is if editing existing code that doesn't yet follow Go style, it's acceptable to leave style change out of scope.
 
 See [this discussion](https://github.com/gopherjs/gopherjs/pull/328#r42312962).
 
