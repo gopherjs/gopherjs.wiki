@@ -4,7 +4,7 @@ This document is evolving and changing as new decisions are made. If you have a 
 
 ### Guidelines for merging PRs
 
-_Note: These are the effective rules as they've been implemented since push access was granted beyond just the project creator (Richard). The health and future of the GopherJS project is being discussed in [issue 894](https://github.com/gopherjs/gopherjs/issues/894), which may result in these guidelines being modified._
+_Note: These are the effective rules as they've been implemented since push access was granted beyond just the project creator (Richard). See [issue 894](https://github.com/gopherjs/gopherjs/issues/894), for some historical context, when the project changed leadership._
 
 As of 2022/09/06, the list of people that have write access to the GopherJS repository includes:
 
@@ -13,11 +13,10 @@ As of 2022/09/06, the list of people that have write access to the GopherJS repo
 - **@myitcv**
 - **@hajimehoshi**
 - **@dmitshur**
-- **@neelance**
 
-These people have access to leave a +2 (LGTM) review and merge PRs.
+These people have access to review and merge PRs.
 
-A PR may be merged after going through a code review and getting one +2 review from one of the people with +2 access. A code change may be pushed directly to master without going through code review, but it's preferable to avoid this whenever possible (use your best judgement). It is always okay to revert a breaking change without waiting for code review.
+A PR may be merged after going through a code review and getting one review from one of these people. A code change may be pushed directly to master without going through code review, but it's preferable to avoid this whenever possible (use your best judgement). It is always okay to revert a breaking change without waiting for code review.
 
 ### Acceptable PRs
 
@@ -29,7 +28,7 @@ Please keep in mind that people who are able to review PRs have limited bandwidt
 
 ### Code style
 
-GopherJS aims to follow the Go style, as described in [Effective Go](https://golang.org/doc/effective_go.html) and [Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments). We also use [golangci-lint](https://golangci-lint.run/) to enforce some project-specific style and linting rules on newly changed code. Most notably, at the moment, we have adopted [gofumpt](https://github.com/mvdan/gofumpt) as a stricter style than the standard [gofmt](https://pkg.go.dev/cmd/gofmt). All new code should follow those rules. There should be no `golint` or `go vet` issues. Only exception is if editing existing code that doesn't yet follow Go style, it's acceptable to leave style change out of scope.
+GopherJS aims to follow the Go style, as described in [Effective Go](https://golang.org/doc/effective_go.html) and [Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments). We also use [golangci-lint](https://golangci-lint.run/) to enforce some project-specific style and linting rules on newly changed code. Most notably, at the moment, we have adopted [gofumpt](https://github.com/mvdan/gofumpt) as a stricter style than the standard [gofmt](https://pkg.go.dev/cmd/gofmt). All new code should follow those rules. There should be no `go vet` issues or other new linter failures added. This is enforced with [golaingci-lint](https://golangci-lint.run/), so as long as CI is green, you should be good to go.
 
 See [this discussion](https://github.com/gopherjs/gopherjs/pull/328#r42312962).
 
