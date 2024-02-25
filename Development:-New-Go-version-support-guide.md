@@ -1,5 +1,3 @@
-# GopherJS: New Go version support guide
-
 This guide is for GopherJS contributors interested in adding support for the latest Go version into GopherJS. If you are only using GopherJS, you probably don't need to worry about it 🙂
 
 ## Background
