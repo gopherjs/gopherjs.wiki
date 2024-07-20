@@ -24,8 +24,9 @@ Follow official instructions to [install/upgrade your system Go toolchain](https
 
 Next, there are 4 places in the GopherJS codebase to be updated for the new Go version:
 
-* The ``go-version`` key in [.github/workflows/measure-size.yml](https://github.com/gopherjs/gopherjs/blob/master/.github/workflows/measure-size.yml) and [.github/workflows/lint.yaml](https://github.com/gopherjs/gopherjs/blob/master/.github/workflows/lint.yaml). It uses semver syntax and should pin the Go version to a specific minor release, for example `~1.18.2`. This defines which version GitHub Actions workflow will use to measure the size of the reference app output.
-* The ``go_version.default`` key in [circle.yml](https://github.com/gopherjs/gopherjs/blob/master/circle.yml). It should be the exact Go version (for example, `1.18.2`) our CircleCI workflow will use to run all tests.
+* Go version used in CI workflows, defined in the `env` → `GO_VERSION` variable. It uses semver syntax and should pin the Go version to a specific minor release, for example `~1.18.2`:
+  - Main CI workflow in [.github/workflows/ci.yml](https://github.com/gopherjs/gopherjs/blob/master/.github/workflows/ci.yml).
+  - Reference app size measurement in [.github/workflows/measure-size.yml](https://github.com/gopherjs/gopherjs/blob/master/.github/workflows/measure-size.yml).
 * Several places in [compiler/version_check.go](https://github.com/gopherjs/gopherjs/blob/master/compiler/version_check.go):
     * Build constraint at the top of the file, for example `//go:build go1.18`. This prevents building GopherJS with an earlier, incompatible version of Go toolchain.
     * `Version` constant that defines the GopherJS version, for example `1.18.0+go1.18.2`. See [GopherJS versioning convention](https://github.com/gopherjs/gopherjs/wiki/Developer-Guidelines#versions) for details.
